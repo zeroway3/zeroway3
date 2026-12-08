@@ -51,6 +51,4 @@
 
 ### 📜 Certifications
 
-<img src="https://img.shields.io/badge/SQLD-SQL%20개발자-0F766E?style=for-the-badge"/>
-
 - **SQL 개발자(SQLD)**
