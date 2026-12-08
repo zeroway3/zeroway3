@@ -1,13 +1,11 @@
 <h2 align="center">Hi, I'm Kim Youngsik 👋</h2>
 <p align="center">
-  <b>2년차 백엔드 개발자</b><br/>
-  NestJS로 실서비스 API를 개발하고 운영하며, 대량 데이터 처리와 장애 원인 분석 및 해결을 주로 맡고 있습니다.
+  <b>백엔드 개발자</b><br/>
 </p>
 
 <p align="center">
   <a href="https://zeroway3.github.io"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
   <a href="mailto:ys0000250000@gmail.com"><img src="https://img.shields.io/badge/Email-161616?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <img src="https://img.shields.io/badge/SQLD-SQL%20개발자-0F766E?style=for-the-badge"/>
 </p>
 
 ---
@@ -48,3 +46,11 @@
 **AI**<br/>
 <img src="https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=claude&logoColor=white"/>
 <img src="https://img.shields.io/badge/Voyage%20AI%20Embedding-1F2937?style=flat-square"/>
+
+---
+
+### 📜 Certifications
+
+<img src="https://img.shields.io/badge/SQLD-SQL%20개발자-0F766E?style=for-the-badge"/>
+
+- **SQL 개발자(SQLD)**
