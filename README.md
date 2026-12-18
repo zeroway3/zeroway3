@@ -52,3 +52,4 @@
 ### 📜 Certifications
 
 - **SQL 개발자(SQLD)**
+- **정보처리기사**
